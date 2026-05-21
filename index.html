@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portofolio Profesional Rosmida Ferawati Siagian - Application & Fullstack Developer" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./assets/icon/favicon.ico" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./dist/css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- AOS (Animate On Scroll) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <title>Rosmida Ferawati Siagian | Portofolio Profesional</title>
+  </head>
+  <body id="beranda">
+    <!-- Scroll to Top -->
+    <div class="scroll-up">
+      <a href="#beranda" aria-label="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+
+    <!-- Header & Navbar -->
+    <header>
+      <div class="navbar">
+        <div class="container">
+          <div class="navbar-box">
+            <a href="#beranda" class="logo">Rosmida<span>.dev</span></a>
+            <ul class="menu">
+              <li><a href="#tentang">Tentang</a></li>
+              <li><a href="#pengalaman">Pengalaman</a></li>
+              <li><a href="#keahlian">Keahlian</a></li>
+              <li><a href="#kompetisi">Prestasi</a></li>
+              <li><a href="#proyek">Proyek</a></li>
+              <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+              <span class="bar"></span>
+              <span class="bar"></span>
+              <span class="bar"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <div class="hero">
+        <div class="container">
+          <div class="hero-box">
+            <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
+              <h3>Selamat Datang di Portofolio Saya</h3>
+              <h1>
+                Hi! Saya <span id="element"></span> <br />
+                Application & Fullstack Developer
+              </h1>
+              <p>
+                Saya adalah lulusan Teknologi Komputer dari Institut Teknologi Del yang berpengalaman dalam pengembangan aplikasi web & mobile, IoT, cloud computing, dan quality assurance. Aktif berprestasi di kancah nasional dan internasional.
+              </p>
+              <div class="hero-buttons">
+                <a href="#proyek" class="btn-primary"><i class="fa-solid fa-code"></i> Lihat Proyek</a>
+                <a href="#kontak" class="btn-secondary"><i class="fa-solid fa-envelope"></i> Hubungi Saya</a>
+              </div>
+            </div>
+            <div class="hero-img-container" data-aos="fade-left" data-aos-duration="1000">
+              <img src="./assets/images/hero.webp?v=1.1" alt="Rosmida Ferawati Siagian" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Waves -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+        <path
+          fill-opacity="1"
+          d="M0,64L48,85.3C96,107,192,149,288,154.7C384,160,480,128,576,138.7C672,149,768,203,864,229.3C960,256,1056,256,1152,245.3C1248,235,1344,213,1392,202.7L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+        ></path>
+      </svg>
+    </header>
+
+    <!-- Tentang -->
+    <section class="tentang" id="tentang">
+      <div class="container">
+        <h1 class="section-title" data-aos="fade-up" data-aos-once="true">Tentang Saya</h1>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Latar belakang pendidikan dan profil singkat saya.</p>
+        
+        <div class="tentang-box">
+          <div class="bio-grid">
+            <div class="bio-img" data-aos="fade-right">
+              <img src="./assets/images/tentang.png?v=1.1" alt="Tentang Rosmida" />
+            </div>
+            <div class="bio-text" data-aos="fade-left" data-aos-delay="100" data-aos-once="true">
+              <h2>Halo! Saya <span>Rosmida Ferawati Siagian</span></h2>
+              <p>
+                Saya adalah fresh graduate D3 Teknologi Komputer dari <span>Institut Teknologi Del</span> dengan pengalaman di bidang pengembangan aplikasi web dan mobile, IoT, cloud computing, dan quality assurance. Memiliki ketertarikan tinggi pada bidang Fullstack Development, QA Engineering, dan Cloud Infrastructure.
+              </p>
+              <p>
+                Saya memiliki pengalaman praktis sebagai Fullstack Developer dengan menggunakan teknologi modern seperti Flutter, REST API, SQL Server, Git workflow, API testing, dan load testing. Saya percaya bahwa memadukan kode yang bersih dengan pemecahan masalah yang efisien adalah kunci untuk menghadirkan solusi teknologi terbaik bagi pengguna.
+              </p>
+              
+              <!-- Pendidikan Card -->
+              <div class="education-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="edu-header">
+                  <div class="edu-title">
+                    <h3>Diploma in Computer Technology</h3>
+                    <p>Institut Teknologi Del — IPK: 3.45 / 4.00</p>
+                  </div>
+                  <span class="edu-date">Sep 2022 - Jul 2025</span>
+                </div>
+                <ul class="edu-details">
+                  <li><i class="fa-solid fa-award"></i> <a href="https://www.metro-online.co/2022/08/tpl-bersama-it-del-lakukan-mou-beasiswa.html" target="_blank" rel="noopener noreferrer">Penerima Beasiswa TPL Tanoto Foundation</a></li>
+                  <li><i class="fa-solid fa-trophy"></i> <a href="https://www.instagram.com/p/DIxvAk4Sz3-/" target="_blank" rel="noopener noreferrer">Juara 3, Huawei ICT Competition 2024–2025 APAC Final</a></li>
+                  <li><i class="fa-solid fa-trophy"></i> <a href="https://jaringbisnis.com/huawei-gelar-final-national-ict-competition-indonesia-2024-2025/" target="_blank" rel="noopener noreferrer">Juara 1, Huawei ICT Competition 2024–2025 National Final</a></li>
+                  <li><i class="fa-solid fa-trophy"></i> <a href="https://drive.google.com/file/d/1mx99OEJQbhQpYYPY2cOON1yuUzriyY7R/view?usp=sharing" target="_blank" rel="noopener noreferrer">Juara 1, Huawei ICT Competition 2024 Tingkat Universitas</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waves -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+      <path
+        fill-opacity="1"
+        d="M0,64L48,85.3C96,107,192,149,288,154.7C384,160,480,128,576,138.7C672,149,768,203,864,229.3C960,256,1056,256,1152,245.3C1248,235,1344,213,1392,202.7L1440,192L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"
+      ></path>
+    </svg>
+
+    <!-- Pengalaman Kerja -->
+    <section class="pengalaman" id="pengalaman">
+      <div class="container">
+        <h1 class="section-title" data-aos="fade-up" data-aos-once="true">Pengalaman Kerja</h1>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Riwayat pengalaman kerja dan magang saya di bidang IT.</p>
+
+        <div class="timeline">
+          <!-- Digital Oasis -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <span class="timeline-date">Nov 2025 - Sekarang</span>
+            <h3 class="timeline-title">Fullstack Developer</h3>
+            <h4 class="timeline-subtitle">Digital Oasis (PT Pilar Timur Teknologi) — Bandung, Indonesia</h4>
+            <p class="timeline-company-desc">Perusahaan pengembang aplikasi dan solusi digital berbasis web & mobile.</p>
+            <ul class="timeline-desc">
+              <li>Mengembangkan aplikasi berbasis Flutter serta berkontribusi pada pengembangan web menggunakan React.js dan Node.js.</li>
+              <li>Mengoptimalkan fitur menggunakan Flutter + Dart dengan penerapan Clean Architecture dan Bloc/Cubit state management.</li>
+              <li>Mengembangkan fitur penting seperti sistem transaksi, manajemen data, dan integrasi payment gateway.</li>
+              <li>Melakukan integrasi RESTful API, handling request/response, serta memastikan stabilitas data.</li>
+              <li>Menggunakan Postman untuk API testing, manual testing, troubleshooting, dan debugging.</li>
+              <li>Melakukan load testing menggunakan k6 untuk menguji performa dan stabilitas backend system.</li>
+              <li>Berkolaborasi dengan tim developer menggunakan Git workflow dalam proses development dan deployment.</li>
+            </ul>
+          </div>
+
+          <!-- PT Tera Multi Wahana -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <span class="timeline-date">Jan 2025 - Agu 2025</span>
+            <h3 class="timeline-title">Application Developer Intern</h3>
+            <h4 class="timeline-subtitle">PT Tera Multi Wahana — Bekasi Selatan, Indonesia</h4>
+            <p class="timeline-company-desc">Perusahaan pengembang sistem manajemen & monitoring bisnis profesional.</p>
+            <ul class="timeline-desc">
+              <li>Mengembangkan aplikasi order dan monitoring berbasis web dengan fitur transaksi, pengelolaan data, dan sistem notifikasi.</li>
+              <li>Berkolaborasi aktif dalam pengembangan sisi frontend dan backend aplikasi dalam lingkungan kerja profesional.</li>
+              <li>Menggunakan Flutter, SQL Server, dan Visual Studio Code dalam proses pengembangan aplikasi.</li>
+              <li>Familiar dengan penggunaan bahasa C# dan backend berbasis .NET pada proses maintenance serta pengembangan sistem.</li>
+              <li>Membantu proses debugging, testing, dan implementasi fitur aplikasi baru sesuai dengan kebutuhan tim dan pengguna.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waves -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+      <path
+        fill-opacity="1"
+        d="M0,64L48,85.3C96,107,192,149,288,154.7C384,160,480,128,576,138.7C672,149,768,203,864,229.3C960,256,1056,256,1152,245.3C1248,235,1344,213,1392,202.7L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+      ></path>
+    </svg>
+
+    <!-- Keahlian -->
+    <section class="keahlian" id="keahlian">
+      <div class="container">
+        <h1 class="section-title" data-aos="fade-up" data-aos-once="true">Keahlian Teknis</h1>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Kumpulan teknologi, bahasa pemrograman, dan tools yang saya kuasai.</p>
+        
+        <div class="skills-grid">
+          <!-- Mobile & Frontend Development -->
+          <div class="skills-category" data-aos="fade-up" data-aos-delay="100">
+            <h4><i class="fa-solid fa-laptop-code"></i> Frontend & Mobile</h4>
+            <div class="skills-tags">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>React.js</span>
+              <span>JavaScript</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Laravel</span>
+              <span>PHP</span>
+              <span>C#</span>
+              <span>.NET</span>
+            </div>
+          </div>
+
+          <!-- Backend & Databases -->
+          <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
+            <h4><i class="fa-solid fa-server"></i> Backend & Database</h4>
+            <div class="skills-tags">
+              <span>Node.js</span>
+              <span>REST API</span>
+              <span>SQL Server</span>
+              <span>SSMS</span>
+              <span>MySQL</span>
+              <span>MongoDB</span>
+            </div>
+          </div>
+
+          <!-- Cloud & DevOps -->
+          <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
+            <h4><i class="fa-solid fa-cloud"></i> Cloud & DevOps</h4>
+            <div class="skills-tags">
+              <span>Docker</span>
+              <span>Kubernetes</span>
+              <span>OpenTofu</span>
+              <span>HAProxy</span>
+              <span>Linux (Ubuntu)</span>
+              <span>CentOS 7</span>
+              <span>Cloud Infrastructure</span>
+              <span>Containerization</span>
+            </div>
+          </div>
+
+          <!-- QA & Testing / Tools -->
+          <div class="skills-category" data-aos="fade-up" data-aos-delay="400">
+            <h4><i class="fa-solid fa-vial-circle-check"></i> QA & Testing Tools</h4>
+            <div class="skills-tags">
+              <span>Postman</span>
+              <span>k6 Load Testing</span>
+              <span>Git / GitHub</span>
+              <span>GitLab</span>
+              <span>API Testing</span>
+              <span>Manual Testing</span>
+              <span>Clean Architecture</span>
+              <span>Bloc/Cubit</span>
+            </div>
+          </div>
+
+          <!-- IoT & Networking -->
+          <div class="skills-category" data-aos="fade-up" data-aos-delay="500">
+            <h4><i class="fa-solid fa-microchip"></i> IoT & Networking</h4>
+            <div class="skills-tags">
+              <span>LoRa Network</span>
+              <span>Blynk App</span>
+              <span>Microcontrollers</span>
+              <span>Cisco Packet Tracer</span>
+              <span>Network Config</span>
+              <span>DNS Server (BIND)</span>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="skills-category" data-aos="fade-up" data-aos-delay="600">
+            <h4><i class="fa-solid fa-people-group"></i> Soft Skills</h4>
+            <div class="skills-tags">
+              <span>Problem Solving</span>
+              <span>Team Collaboration</span>
+              <span>Communication</span>
+              <span>Leadership</span>
+              <span>Project Management</span>
+              <span>Adaptability</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waves -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+      <path
+        fill-opacity="1"
+        d="M0,64L48,85.3C96,107,192,149,288,154.7C384,160,480,128,576,138.7C672,149,768,203,864,229.3C960,256,1056,256,1152,245.3C1248,235,1344,213,1392,202.7L1440,192L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"
+      ></path>
+    </svg>
+
+    <!-- Kompetisi & Penghargaan -->
+    <section class="kompetisi" id="kompetisi">
+      <div class="container">
+        <h1 class="section-title" data-aos="fade-up" data-aos-once="true">Kompetisi & Penghargaan</h1>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Prestasi akademik dan kompetisi teknologi tingkat nasional/internasional.</p>
+
+        <div class="achievements-grid">
+          <!-- Huawei ICT APAC -->
+          <a href="https://www.instagram.com/p/DIxvAk4Sz3-/" target="_blank" rel="noopener noreferrer" class="achievement-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="achievement-icon"><i class="fa-solid fa-trophy"></i></div>
+            <h3>3rd Prize</h3>
+            <h4>Huawei ICT Competition 2024–2025 APAC Final</h4>
+            <p>Berkompetisi pada bidang Computing Track di tingkat regional Asia Pasifik, membuktikan keahlian dalam infrastruktur cloud, server, dan teknologi komputasi Huawei.</p>
+          </a>
+
+          <!-- Huawei ICT National -->
+          <a href="https://jaringbisnis.com/huawei-gelar-final-national-ict-competition-indonesia-2024-2025/" target="_blank" rel="noopener noreferrer" class="achievement-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="achievement-icon"><i class="fa-solid fa-medal"></i></div>
+            <h3>1st Winner</h3>
+            <h4>Huawei ICT Competition 2024–2025 National Final</h4>
+            <p>Juara pertama di tingkat nasional Indonesia pada Computing Track, bersaing dengan perguruan tinggi terbaik dari seluruh penjuru negeri.</p>
+          </a>
+
+          <!-- Huawei ICT University -->
+          <a href="https://drive.google.com/file/d/1mx99OEJQbhQpYYPY2cOON1yuUzriyY7R/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="achievement-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="achievement-icon"><i class="fa-solid fa-award"></i></div>
+            <h3>Winner</h3>
+            <h4>Huawei ICT Competition 2024 University Level</h4>
+            <p>Memenangkan seleksi di tingkat universitas dalam kompetisi Huawei Computing Track, menjadi perwakilan resmi dari Institut Teknologi Del.</p>
+          </a>
+
+          <!-- CTF Finalist -->
+          <div class="achievement-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="achievement-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Top 10 Finalist</h3>
+            <h4>Capture The Flag (CTF) Competition IT Del</h4>
+            <p>Masuk jajaran 10 finalis teratas dalam kompetisi keamanan siber lokal IT Del, memecahkan tantangan kriptografi, web exploitation, dan analisis forensik.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waves -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+      <path
+        fill-opacity="1"
+        d="M0,64L48,85.3C96,107,192,149,288,154.7C384,160,480,128,576,138.7C672,149,768,203,864,229.3C960,256,1056,256,1152,245.3C1248,235,1344,213,1392,202.7L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+      ></path>
+    </svg>
+
+    <!-- Pengalaman Organisasi -->
+    <section class="organisasi" id="organisasi">
+      <div class="container">
+        <h1 class="section-title" data-aos="fade-up" data-aos-once="true">Pengalaman Organisasi</h1>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Keterlibatan aktif saya dalam berorganisasi dan kegiatan ekstrakurikuler kampus.</p>
+
+        <div class="org-grid">
+          <!-- HIMATEK Education -->
+          <div class="org-card" data-aos="fade-up" data-aos-delay="100">
+            <span class="org-role">Education Division</span>
+            <h3 class="org-title">HIMATEK (Himpunan Mahasiswa Teknologi Komputer)</h3>
+            <h4 class="org-institution">Institut Teknologi Del</h4>
+            <span class="org-date">Agu 2024 - Agu 2025</span>
+            <ul class="org-desc">
+              <li>Membantu meningkatkan kualitas akademik mahasiswa Teknologi Komputer melalui kegiatan edukatif.</li>
+              <li>Mengorganisir kelompok belajar tambahan untuk mendalami materi perkuliahan yang kompleks.</li>
+              <li>Menjadi jembatan komunikasi aspirasi akademik antara mahasiswa dengan pihak program studi.</li>
+            </ul>
+          </div>
+
+          <!-- HIMATEK PR -->
+          <div class="org-card" data-aos="fade-up" data-aos-delay="200">
+            <span class="org-role">Public Relations Division</span>
+            <h3 class="org-title">HIMATEK (Himpunan Mahasiswa Teknologi Komputer)</h3>
+            <h4 class="org-institution">Institut Teknologi Del</h4>
+            <span class="org-date">Nov 2022 - Nov 2023</span>
+            <ul class="org-desc">
+              <li>Mengelola komunikasi internal organisasi melalui media komunikasi daring seperti grup dan email.</li>
+              <li>Mengoordinasikan agenda dan alur informasi antar divisi dalam pelaksanaan program kerja.</li>
+              <li>Mengorganisir pertemuan formal serta diskusi internal rutin pengurus himpunan.</li>
+            </ul>
+          </div>
+
+          <!-- 3DC Club -->
+          <div class="org-card" data-aos="fade-up" data-aos-delay="300">
+            <span class="org-role">Drama Division</span>
+            <h3 class="org-title">Del Dance Drama Club (3DC)</h3>
+            <h4 class="org-institution">Institut Teknologi Del</h4>
+            <span class="org-date">Nov 2022 - Jul 2025</span>
+            <ul class="org-desc">
+              <li>Berpartisipasi aktif dalam produksi pertunjukan drama dan pementasan seni kampus.</li>
+              <li>Mengikuti latihan rutin mingguan guna mempersiapkan penampilan seni untuk event resmi IT Del.</li>
+              <li>Berkolaborasi dengan tim kreatif dalam mendukung keberhasilan setiap pementasan drama.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waves -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+      <path
+        fill-opacity="1"
+        d="M0,64L48,85.3C96,107,192,149,288,154.7C384,160,480,128,576,138.7C672,149,768,203,864,229.3C960,256,1056,256,1152,245.3C1248,235,1344,213,1392,202.7L1440,192L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"
+      ></path>
+    </svg>
+
+    <!-- Proyek -->
+    <section class="proyek" id="proyek">
+      <div class="container">
+        <h1 class="section-title" data-aos="fade-up">Proyek Pilihan</h1>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          Beberapa proyek pengembangan perangkat lunak, IoT, dan cloud yang telah saya selesaikan.
+        </p>
+
+        <div class="proyek-box">
+          <!-- Proyek 1 (LoRa) -->
+          <div class="box" data-aos="fade-up" data-aos-delay="100">
+            <div class="proyek-img-container">
+              <img src="./assets/images/proyek/proyek1.webp" alt="Data Security on LoRa Network">
+            </div>
+            <div class="proyek-desc">
+              <h2>LoRa Network Security</h2>
+              <p>Mengembangkan mekanisme enkripsi dan keamanan data pada transmisi jaringan nirkabel jarak jauh LoRa menggunakan tanda tangan digital untuk mencegah serangan intersepsi (sniffing attack).</p>
+              <div class="proyek-tags">
+                <span>LoRa</span>
+                <span>Digital Signature</span>
+                <span>IoT Security</span>
+                <span>Microcontrollers</span>
+              </div>
+              <div class="proyek-btn">
+                <a href="#" class="btn-demo"><i class="fa-solid fa-shield-halved"></i> Security Project</a>
+                <a href="https://github.com/rosmidaferawatisiagian" target="_blank" class="btn-code"><i class="fa-brands fa-github"></i> Repository</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyek 2 (Kubernetes) -->
+          <div class="box" data-aos="fade-up" data-aos-delay="200">
+            <div class="proyek-img-container">
+              <img src="./assets/images/proyek/proyek2.webp" alt="Kubernetes Automation with OpenTofu">
+            </div>
+            <div class="proyek-desc">
+              <h2>Kubernetes & OpenTofu Automation</h2>
+              <p>Otomatisasi deployment orchestration container pada kluster Kubernetes, konfigurasi storage menggunakan Persistent Volume (PV), dan Persistent Volume Claim (PVC) dengan OpenTofu di Minikube.</p>
+              <div class="proyek-tags">
+                <span>Kubernetes</span>
+                <span>OpenTofu</span>
+                <span>Minikube</span>
+                <span>DevOps</span>
+              </div>
+              <div class="proyek-btn">
+                <a href="#" class="btn-demo"><i class="fa-solid fa-gears"></i> Infrastructure</a>
+                <a href="https://github.com/rosmidaferawatisiagian" target="_blank" class="btn-code"><i class="fa-brands fa-github"></i> Repository</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyek 3 (Mushroom IoT) -->
+          <div class="box" data-aos="fade-up" data-aos-delay="300">
+            <div class="proyek-img-container">
+              <img src="./assets/images/proyek/proyek3.webp" alt="IoT Oyster Mushroom Cultivation">
+            </div>
+            <div class="proyek-desc">
+              <h2>IoT Oyster Mushroom Cultivation</h2>
+              <p>Memimpin perancangan sistem pemantauan dan kontrol kelembaban serta suhu udara otomatis berbasis Internet of Things untuk budidaya jamur tiram, menggunakan mikrokontroler dan integrasi aplikasi Blynk.</p>
+              <div class="proyek-tags">
+                <span>IoT</span>
+                <span>Blynk App</span>
+                <span>Sensors & Actuators</span>
+                <span>Microcontrollers</span>
+              </div>
+              <div class="proyek-btn">
+                <a href="#" class="btn-demo"><i class="fa-solid fa-microchip"></i> Hardware Project</a>
+                <a href="https://github.com/rosmidaferawatisiagian" target="_blank" class="btn-code"><i class="fa-brands fa-github"></i> Repository</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyek 4 (Laboratory Inventory) -->
+          <div class="box" data-aos="fade-up" data-aos-delay="400">
+            <div class="proyek-img-container">
+              <img src="./assets/images/proyek/proyek4.webp" alt="Laboratory Inventory System">
+            </div>
+            <div class="proyek-desc">
+              <h2>Lab Inventory Borrowing System</h2>
+              <p>Memimpin pengembangan platform web manajemen peminjaman alat laboratorium menggunakan Laravel Framework untuk mempermudah inventarisasi dan tracking peminjaman fasilitas di lingkungan kampus.</p>
+              <div class="proyek-tags">
+                <span>Laravel</span>
+                <span>MySQL</span>
+                <span>Bootstrap</span>
+                <span>Web App</span>
+              </div>
+              <div class="proyek-btn">
+                <a href="#" class="btn-demo"><i class="fa-solid fa-earth-americas"></i> Live Demo</a>
+                <a href="https://github.com/rosmidaferawatisiagian" target="_blank" class="btn-code"><i class="fa-brands fa-github"></i> Repository</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waves -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+      <path
+        fill-opacity="1"
+        d="M0,64L48,85.3C96,107,192,149,288,154.7C384,160,480,128,576,138.7C672,149,768,203,864,229.3C960,256,1056,256,1152,245.3C1248,235,1344,213,1392,202.7L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+      ></path>
+    </svg>
+
+    <!-- Kontak & Footer -->
+    <footer id="kontak">
+      <div class="container">
+        <div class="footer-content">
+          <a href="#beranda" class="footer-logo" data-aos="zoom-in">Rosmida<span>.dev</span></a>
+          <h2 data-aos="fade-up" data-aos-delay="100" style="font-size: 28px; font-weight: 700; margin-top: 10px;">Mari Berkolaborasi!</h2>
+          <p data-aos="fade-up" data-aos-delay="200" style="max-width: 550px; color: var(--text-secondary); margin-bottom: 10px; margin-inline: auto;">
+            Hubungi saya untuk mendiskusikan peluang kerja sama, project baru, atau lowongan pekerjaan Fullstack Developer, QA Engineer, dan Cloud Infrastructure.
+          </p>
+          <a href="mailto:rosmidaferawatisiagian@gmail.com" class="footer-email" data-aos="fade-up" data-aos-delay="300">rosmidaferawatisiagian@gmail.com</a>
+          <p data-aos="fade-up" data-aos-delay="350" style="font-size: 16px; color: var(--text-primary); font-weight: 500;"><i class="fa-solid fa-phone"></i> +62 821-6338-7810</p>
+          
+          <div class="social" data-aos="fade-up" data-aos-delay="400">
+            <a href="https://instagram.com/rosmida_ferawati" target="_blank" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://github.com/rosmidaferawatisiagian" target="_blank" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/rosmida-ferawati-siagian-625723274" target="_blank" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+          
+          <p>&copy; 2026 <span>Rosmida Ferawati Siagian</span>. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="./dist/js/script.js"></script>
+
+    <!-- Type Js -->
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["Rosmida Ferawati Siagian", "Fullstack Developer", "QA Engineer", "Cloud Infrastructure Enthusiast"],
+        typeSpeed: 60,
+        loop: true,
+        backSpeed: 30,
+        showCursor: true,
+        cursorChar: "|",
+        backDelay: 1500,
+      });
+    </script>
+    
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        once: true,
+        duration: 1000
+      });
+    </script>
+  </body>
+</html>
